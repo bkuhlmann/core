@@ -59,7 +59,7 @@ A `Composable` module is available to you should you need to use {function_compo
 
 * `+>>+`: Forward composition.
 * `+<<+`: Backward composition.
-* `+#call+`: The primary method to implement in order to be composable. Fails with a `NoMethodError` if not implemented.
+* `+#call+`: The primary method to implement in order to be composable. Fails with a `AbstractMethodError` if not implemented.
 
 To use, include `Composable` and implement `#call` as follows:
 

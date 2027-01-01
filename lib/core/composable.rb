@@ -7,6 +7,6 @@ module Core
 
     def <<(other) = method(:call) << other
 
-    def call = fail NoMethodError, "`#{self.class.name}##{__method__}` must be implemented."
+    def call = fail AbstractMethodError, "`#{self.class.name}##{__method__}` must be implemented."
   end
 end
